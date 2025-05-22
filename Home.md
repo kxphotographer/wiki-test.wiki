@@ -5,3 +5,5 @@ Testing updating wiki via git as described [here](https://docs.github.com/en/com
 Seems that the first page must be created manually to make a git repo for the wiki available.
 
 (Update) Yay I could clone and am now updating the file via the wiki git repo! 🙌🏻
+
+[To sub directory](./subdirectory/SubdirectoryHome)
